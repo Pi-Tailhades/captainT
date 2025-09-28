@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscription</title>
+    <!-- Lien vers le CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css">
+</head>
+<body>
+
+<!-- Navigation Bootstrap -->
+<nav class="navbar navbar-expand-lg navbar-light bg-light">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="accueil.php">Trad in</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item">
+                    <a class="nav-link active" aria-current="page" href="accueil.php">Accueil</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="annonces.php">Mes annonces</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="demandes.html">Mes demandes</a>
+                </li>
+            </ul>
+        </div>
+        <!-- Icône de profil à droite -->
+        <a href="profil.php">
+            <i class="bi bi-person-circle"></i>
+        </a>
+    </div>
+</nav>
+
+
+
+<form method="post" action="upload.php" class="mt-4 p-4 border rounded shadow bg-light"
+      style="max-width: 500px; margin: auto;" onsubmit="return validatePassword()" enctype="multipart/form-data">
+
+    <h2 class="text-center mb-4">Inscription</h2>
+    <div class="mb-3">
+        <label for="mail" class="form-label">Adresse email</label>
+        <input type="email" class="form-control" id="mail" name="mail" required placeholder="Entrez votre email">
+    </div>
+    <div class="mb-3">
+        <label for="mdp" class="form-label">Mot de passe</label>
+        <input type="password" class="form-control" id="mdp" name="mdp" required placeholder="Entrez votre mot de passe">
+    </div>
+    <div class="mb-3">
+        <label for="confirmmdp" class="form-label">Confirmez le mot de passe</label>
+        <input type="password" class="form-control" id="confirmmdp" name="confirmmdp" required placeholder="Confirmez votre mot de passe">
+    </div>
+    <div class="mb-3">
+        <label for="nom" class="form-label">Nom</label>
+        <input type="text" class="form-control" id="nom" name="nom" required placeholder="Entrez votre nom">
+    </div>
+    <div class="mb-3">
+        <label for="prenom" class="form-label">Prénom</label>
+        <input type="text" class="form-control" id="prenom" name="prenom" required placeholder="Entrez votre prénom">
+    </div>
+    <div class="mb-3">
+        <label for="num" class="form-label">Numèro de téléphone</label>
+        <input type="number" class="form-control" id="num" name="num" required placeholder="Entrez votre numéro">
+    </div>
+    <div class="mb-3">
+        <label for="skills" class="form-label">Compétences</label>
+        <textarea class="form-control" id="skills" name="skills" rows="3" placeholder="Listez vos compétences"></textarea>
+    </div>
+
+    <div class="mb-3">
+        <label for="photo" class="form-label">Photo de profil</label>
+        <input type="file" class="form-control" id="photo" name="photo">
+    </div>
+
+    <button type="submit" class="btn btn-primary w-100">S'inscrire</button>
+</form>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-5 mt-5">
+    <p>&copy; 2024 Trad in. Tous droits réservés.</p>
+</footer>
+
+<!-- Lien vers le JavaScript -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
